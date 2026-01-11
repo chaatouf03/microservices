@@ -9,7 +9,7 @@ import com.org.emprunt.entities.Emprunter;
 import com.org.emprunt.service.EmpruntService;
 
 @RestController
-@RequestMapping("/emprunts")
+@RequestMapping("/api/emprunts")
 public class EmpruntController {
 
     private final EmpruntService service;

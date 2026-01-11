@@ -1,3 +1,6 @@
+server:
+  port: 9999
+
 spring:
   application:
     name: gateway-service
@@ -8,6 +11,19 @@ spring:
         locator:
           enabled: true
           lower-case-service-id: true
+      routes:
+        - id: user-service
+          uri: lb://user-service
+          predicates:
+            - Path=/api/users/**
+        - id: book-service
+          uri: lb://book-service
+          predicates:
+            - Path=/api/books/**
+        - id: emprunt-service
+          uri: lb://emprunt-service
+          predicates:
+            - Path=/api/emprunts/**
 
 eureka:
   client:
