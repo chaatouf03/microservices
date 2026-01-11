@@ -1,8 +1,8 @@
 # Application de Gestion d'Emprunts - Architecture Microservices
 
 ## Auteur
-**Nom:** [Votre Nom]  
-**Prénom:** [Votre Prénom]
+**Nom:** Chaatouf 
+**Prénom:** Ilyas
 
 ## Description du Projet
 
@@ -239,7 +239,3 @@ Pour développer localement (sans Docker) :
 - Implémenter la résilience avec Circuit Breaker (Resilience4j)
 - Ajouter la traçabilité distribuée (Spring Cloud Sleuth/Zipkin)
 - Sécuriser les APIs avec Spring Security et OAuth2
-
-## Licence
-
-[Spécifier la licence si applicable]
